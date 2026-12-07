@@ -1,6 +1,8 @@
 # VoltNexX
 
-![VoltNexX illustrated cover](docs/portfolio/cover.svg)
+![VoltNexX running locally](docs/portfolio/app-screenshot.jpg)
+
+Captured locally from the running Streamlit simulator after the default disturbance run.
 
 **Inverter response simulator** · Python · NumPy · Streamlit · Plotly
 
@@ -10,9 +12,6 @@ Explore how a simplified inverter model responds to voltage dips, frequency step
 
 The prototype simulates prescribed disturbances, models current-limited demand, and exports waveforms and indicators as CSV or JSON.
 
-![Conceptual workflow](docs/portfolio/workflow.svg)
-
-This diagram describes the workflow; it is not an app screenshot.
 
 ## Run locally
 
