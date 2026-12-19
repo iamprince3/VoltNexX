@@ -17,11 +17,11 @@ A grid-voltage dip can raise the current demand for a given active-power target.
 
 | Evidence | What it establishes |
 | --- | --- |
-| Published Streamlit capture | A local application view and its scenario controls. This capture shows a displayed current limit of 18.04 A. |
+| Published Streamlit capture | A local application view and its scenario controls. The capture shows 18.04 A peak current demand and 17.32 A peak simulated current; demand and modeled output are distinct indicators. |
 | Published waveform and README result | The archived default-run summary reports 0.80 p.u. minimum voltage and 17.32 A modeled peak current, with 17.32 A as the configured limit in that summary. |
 | Verification | The project README records 8 tests passing for the prior preview. A fresh simulation test was not performed for this documentation update. |
 
-Do not read the UI capture and the archived numerical summary as one matched sample. The presentation intentionally preserves the different configuration values rather than filling the gap with an inferred or retouched result.
+The UI demand (18.04 A) is not the configured clamp. The archived default-run summary records a 17.32 A configured limit and 17.32 A modeled output. This is evidence about the simulated scenario only.
 
 ## Engineering boundary
 

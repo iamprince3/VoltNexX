@@ -35,7 +35,7 @@ These are intended entry points. Local verification for this preview: **8 passed
 
 ![Default simulation waveforms](docs/portfolio/default-waveforms.png)
 
-Default-run outputs: voltage minimum **0.80 p.u.**, simulated current peak **17.32 A**, and configured current limit **17.32 A**. These numbers are the archived waveform/default-result summary. The separately captured UI displays a configured current limit of 18.04 A; the screenshot and numerical summary should not be treated as one run. Both are model output, not bench measurements.
+Default-run outputs: voltage minimum **0.80 p.u.**, simulated current peak **17.32 A**, and configured current limit **17.32 A**. These numbers are the archived waveform/default-result summary. The separately captured UI shows 18.04 A peak current demand before limiting; this is not the configured current limit. Both are model output, not bench measurements.
 
 ## Limitations
 
