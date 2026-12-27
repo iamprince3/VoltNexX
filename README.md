@@ -44,3 +44,10 @@ Educational average-value/RMS simulation only. Not a switching, closed-loop cont
 ## Credits
 
 Portfolio project: Prince Kumar. Confirm contributor and third-party credits before selecting a license.
+
+
+## Corporate technical portfolio
+
+New professional evidence-based report and editable PowerPoint. The original SOP, source and recorded evidence remain preserved.
+
+- **VoltNexX:** [PDF report](Documentation/Corporate_Portfolio/VoltNexX_Corporate_Portfolio.pdf) · [PowerPoint](Documentation/Corporate_Portfolio/VoltNexX_Corporate_Presentation.pptx) · [Evidence index](Documentation/Corporate_Portfolio/README.md)
