@@ -51,3 +51,11 @@ Portfolio project: Prince Kumar. Confirm contributor and third-party credits bef
 New professional evidence-based report and editable PowerPoint. The original SOP, source and recorded evidence remain preserved.
 
 - **VoltNexX:** [PDF report](Documentation/Corporate_Portfolio/VoltNexX_Corporate_Portfolio.pdf) · [PowerPoint](Documentation/Corporate_Portfolio/VoltNexX_Corporate_Presentation.pptx) · [Evidence index](Documentation/Corporate_Portfolio/README.md)
+
+
+## Reproduction reference index
+
+Streamlit/requirements path; independent hardware validation pending.
+
+- Project-specific technical documentation: [Documentation/Industrial_SOP/VoltNexX_README_SOP.md](https://github.com/iamprince3/VoltNexX/blob/4c97bc7320bc45944ff1dbcb830f36f0644c57a5/Documentation/Industrial_SOP/VoltNexX_README_SOP.md)
+- Tracked visual or source artifact: [docs/portfolio/app-screenshot.jpg](https://github.com/iamprince3/VoltNexX/blob/4c97bc7320bc45944ff1dbcb830f36f0644c57a5/docs/portfolio/app-screenshot.jpg)
